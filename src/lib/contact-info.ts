@@ -1,2 +1,2 @@
-export const BUSINESS_PHONE_DISPLAY = "+1 406 500 0125";
-export const BUSINESS_PHONE_HREF = "tel:+14065000125";
+export const BUSINESS_PHONE_DISPLAY = "+1 406 5172 525";
+export const BUSINESS_PHONE_HREF = "tel:+14065172525";
