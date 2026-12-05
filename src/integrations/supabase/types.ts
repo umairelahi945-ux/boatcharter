@@ -40,6 +40,7 @@ export type Database = {
           with_snacks_price_cents: number
           without_snacks_price_cents: number
         }
+        ComputedFields: never
         Insert: {
           amenities?: string[]
           archived_at?: string | null
@@ -123,6 +124,7 @@ export type Database = {
           total_price_cents: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           additional_passengers?: number
           admin_status?: string | null
@@ -204,6 +206,7 @@ export type Database = {
           name: string
           phone: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           dedupe_key: string
@@ -237,6 +240,7 @@ export type Database = {
           sort_order: number
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -277,6 +281,7 @@ export type Database = {
           status: string
           transaction_id: string
         }
+        ComputedFields: never
         Insert: {
           amount_cents?: number
           boat_id?: string | null
@@ -331,6 +336,7 @@ export type Database = {
           transaction_type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount_cents?: number
           boat_id?: string | null
@@ -396,6 +402,7 @@ export type Database = {
           transaction_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount_cents?: number
           booking_id?: string | null
@@ -440,6 +447,7 @@ export type Database = {
           map_location: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           cancellation_policy?: string
           id?: number
@@ -463,6 +471,7 @@ export type Database = {
           role: Database["public"]["Enums"]["app_role"]
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: string
@@ -482,15 +491,16 @@ export type Database = {
           event_id: string
           event_type: string
           id: string
-          payload: Json
+          payload: NonNullable<Json>
           processed_at: string
           provider: string
         }
+        ComputedFields: never
         Insert: {
           event_id: string
           event_type?: string
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           processed_at?: string
           provider?: string
         }
@@ -498,7 +508,7 @@ export type Database = {
           event_id?: string
           event_type?: string
           id?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           processed_at?: string
           provider?: string
         }
@@ -516,7 +526,10 @@ export type Database = {
         }
         Returns: boolean
       }
-      is_authorized_admin: { Args: never; Returns: boolean }
+      is_authorized_admin: {
+        Args: Record<PropertyKey, never>
+        Returns: boolean
+      }
     }
     Enums: {
       app_role: "admin" | "user"
