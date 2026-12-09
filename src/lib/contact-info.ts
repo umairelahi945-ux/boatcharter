@@ -1,2 +1,3 @@
 export const BUSINESS_PHONE_DISPLAY = "+1 406 5172 525";
 export const BUSINESS_PHONE_HREF = "tel:+14065172525";
+export const BUSINESS_WHATSAPP_HREF = "https://wa.me/14065172525";
